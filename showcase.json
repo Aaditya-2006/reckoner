@@ -1,0 +1,12 @@
+{
+  "docs": [
+    {"id": "attention", "title": "Attention Is All You Need (Vaswani et al.)", "pdf": "pdfs/attention.pdf",
+     "url": "https://arxiv.org/abs/1706.03762"},
+    {"id": "atmega328p", "title": "ATmega328P datasheet (Microchip)", "pdf": "pdfs/atmega328p.pdf",
+     "url": "https://www.microchip.com/en-us/product/ATmega328P"}
+  ],
+  "examples": [
+    {"doc": "attention", "q": "What BLEU score does the big Transformer get on WMT 2014 English-to-German?"},
+    {"doc": "atmega328p", "q": "Which pins can output PWM from Timer/Counter1 and what is the maximum DC current per I/O pin?"}
+  ]
+}
