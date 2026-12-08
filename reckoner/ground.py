@@ -10,7 +10,7 @@ N_AUG = 10   # colpali-engine appends 10 "augmentation" tokens to every query; s
 
 
 def similarity_heatmap(q: torch.Tensor, patches: torch.Tensor, grid: tuple,
-                       skip_last: int = N_AUG, pct: float = 0.90, sigma: float = 0.8) -> np.ndarray:
+                       skip_last: int = N_AUG, pct: float = 0.90, sigma: float = 0.8, mask = None) -> np.ndarray:
     """q: (Nq, D) query token vectors; patches: (rows*cols, D). Returns a (rows, cols) map in [0, 1].
     For every query token keep only the patches above its own `pct` percentile, then sum what is left,
     so a patch lights up when many query tokens consider it one of their best matches."""
