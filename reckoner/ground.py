@@ -20,6 +20,8 @@ def similarity_heatmap(q: torch.Tensor, patches: torch.Tensor, grid: tuple,
     sims = q.float() @ patches.float().T                                  # (Nq, rows*cols)
     thr = torch.quantile(sims, pct, dim=1, keepdim=True)
     heat = (sims - thr).clamp(min=0).sum(0).view(rows, cols).numpy()
+    if mask is not None:
+        heat = heat * mask
     if sigma > 0:
         heat = ndimage.gaussian_filter(heat, sigma)
     return heat / (heat.max() + 1e-8)
@@ -53,3 +55,12 @@ def overlay(img: Image.Image, heat: np.ndarray, boxes=(), alpha: float = 0.65) -
     for (x0, y0, x1, y1), _ in boxes:
         d.rectangle([x0, y0, x1, y1], outline=(0, 90, 255), width=max(3, img.width // 300))
     return out
+
+def ink_mask(img, grid, thresh=245, dilate=1):
+    """(rows, cols) bool: True for patch cells that contain ink, or sit next to one that does."""
+    rows, cols = grid
+    a = np.asarray(img.convert("L"))
+    ys = np.linspace(0, a.shape[0], rows + 1).astype(int)
+    xs = np.linspace(0, a.shape[1], cols + 1).astype(int)
+    ink = np.array([[a[ys[r]:ys[r + 1], xs[c]:xs[c + 1]].min() < thresh for c in range(cols)] for r in range(rows)])
+    return ndimage.binary_dilation(ink, iterations=dilate) if dilate else ink
