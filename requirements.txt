@@ -1,0 +1,9 @@
+torch==2.9.1            # must be a version the ZeroGPU docs list (2.8.0 - 2.11.0 when this was written)
+colpali-engine==0.3.18  # pulls transformers 5.x, peft, torchvision
+accelerate
+pymupdf
+scipy
+pillow
+openai
+safetensors
+tqdm
