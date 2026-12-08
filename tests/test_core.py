@@ -1,5 +1,5 @@
 import numpy as np, torch, torch.nn.functional as F
-# from reckoner.ground import evidence_boxes, similarity_heatmap   # written in section 7
+from reckoner.ground import evidence_boxes, similarity_heatmap   # written in section 7
 from reckoner.index import PageEmbedding, PageIndex
 
 D, GH, GW, N, HOT = 32, 8, 6, 12, 7
@@ -27,10 +27,10 @@ def test_search():
         assert idx.search(Q, k=3, mode=mode)[0][0] == HOT
 
 
-# def test_heatmap_and_box():
-#     patches, grid = idx.patches(HOT)
-#     heat = similarity_heatmap(Q, patches, grid)
-#     r, c = np.unravel_index(heat.argmax(), heat.shape)
-#     assert 2 <= r <= 3 and 3 <= c <= 4
-#     (x0, y0, x1, y1), _ = evidence_boxes(heat, (600, 800))[0]
-#     assert 3 <= (x0 + x1) / 2 / 600 * GW <= 5.5 and 2 <= (y0 + y1) / 2 / 800 * GH <= 4.5
+def test_heatmap_and_box():
+    patches, grid = idx.patches(HOT)
+    heat = similarity_heatmap(Q, patches, grid)
+    r, c = np.unravel_index(heat.argmax(), heat.shape)
+    assert 2 <= r <= 3 and 3 <= c <= 4
+    (x0, y0, x1, y1), _ = evidence_boxes(heat, (600, 800))[0]
+    assert 3 <= (x0 + x1) / 2 / 600 * GW <= 5.5 and 2 <= (y0 + y1) / 2 / 800 * GH <= 4.5
