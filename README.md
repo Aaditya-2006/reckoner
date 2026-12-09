@@ -147,10 +147,4 @@ The suite runs without a GPU or model weights. A stand-in retriever exercises in
  
 Uploaded PDFs are rendered in a per-session temporary folder that is deleted when the session ends. If the "write a cited answer" option is on, the retrieved page images are sent to the configured third-party VLM API; untick it to keep everything on the server. Some free API tiers may use prompts to improve their products, so avoid uploading confidential documents.
  
-## Credits and licenses
- 
-- ColPali: Faysse et al., *ColPali: Efficient Document Retrieval with Vision Language Models* (2024), and the [colpali-engine](https://github.com/illuin-tech/colpali) library.
-- Retriever: [`vidore/colqwen2.5-v0.2`](https://huggingface.co/vidore/colqwen2.5-v0.2). Read the model card: at the time of writing the adapter is MIT, while the Qwen2.5-VL-3B backbone is under Qwen's research license.
-- Showcase documents are the property of their authors and vendors; they are not redistributed here. Source links are in `showcase.json`.
-- Code license: add a `LICENSE` file to this repository (MIT is a common choice).
  
