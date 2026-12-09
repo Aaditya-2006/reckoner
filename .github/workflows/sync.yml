@@ -1,0 +1,21 @@
+name: Sync to Hugging Face Space
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Push a history-free snapshot to the Space
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        run: |
+          rm -rf .git
+          git init -b main
+          git config user.email "ci@users.noreply.github.com"
+          git config user.name "CI"
+          git add -A
+          git commit -m "Deploy ${GITHUB_SHA}"
+          git push --force https://aadi-raj:${HF_TOKEN}@huggingface.co/spaces/aadi-raj/reckoner HEAD:main
