@@ -1,0 +1,37 @@
+{"id": "q01", "doc": "attention", "question": "How many BLEU points does the largest Transformer score on English-to-German newstest2014, and how does that compare with the best ensemble in the same comparison?", "gold_pages": [8], "type": "table", "answer_contains": ["28.4"]}
+{"id": "q02", "doc": "attention", "question": "How does the cost of one attention layer scale with sequence length and representation size, versus a recurrent unit?", "gold_pages": [6], "type": "table"}
+{"id": "q03", "doc": "attention", "question": "In the ablation of model variations, how does using only one attention head change the translation score compared with the base setting?", "gold_pages": [9], "type": "table", "answer_contains": ["0.9"]}
+{"id": "q04", "doc": "attention", "question": "What F1 does the four-layer Transformer reach on the Wall Street Journal parsing test when trained on that corpus alone?", "gold_pages": [10], "type": "table", "answer_contains": ["91.3"]}
+{"id": "q05", "doc": "attention", "question": "How much training compute, in floating point operations, did the base model need for English-to-German, compared with the big model?", "gold_pages": [8], "type": "table", "answer_contains": ["3.3", "2.3"]}
+{"id": "q06", "doc": "attention", "question": "Show the diagram of the whole encoder-decoder network with the stacked blocks and the positional signal added to the embeddings.", "gold_pages": [3], "type": "figure"}
+{"id": "q07", "doc": "attention", "question": "Which figure contrasts the single dot-product attention computation with several attention heads running side by side?", "gold_pages": [4], "type": "figure"}
+{"id": "q08", "doc": "attention", "question": "Where is the visualization of a head connecting a verb to a word many positions away in the same sentence?", "gold_pages": [13], "type": "figure"}
+{"id": "q09", "doc": "attention", "question": "Which illustration shows heads that seem to work out what a pronoun refers to?", "gold_pages": [14], "type": "figure"}
+{"id": "q10", "doc": "attention", "question": "Find the picture in which different heads appear to specialise in the grammatical structure of a sentence.", "gold_pages": [15], "type": "figure"}
+{"id": "q11", "doc": "attention", "question": "What optimiser settings and warm-up length were used to train the models?", "gold_pages": [7], "type": "text", "answer_contains": ["4000"]}
+{"id": "q12", "doc": "attention", "question": "How long did the larger models train, and on what hardware?", "gold_pages": [7, 8], "type": "text", "answer_contains": ["P100"]}
+{"id": "q13", "doc": "attention", "question": "How much dropout and label smoothing is applied when training the baseline model?", "gold_pages": [8, 9], "type": "text", "answer_contains": ["0.1"]}
+{"id": "q14", "doc": "attention", "question": "How many identical layers are stacked in the encoder, and what output dimension does every sub-layer produce?", "gold_pages": [3], "type": "text", "answer_contains": ["512"]}
+{"id": "q15", "doc": "attention", "question": "What is the hidden width of the feed-forward network inside each layer?", "gold_pages": [5, 9], "type": "text", "answer_contains": ["2048"]}
+{"id": "a01", "doc": "atmega328p", "question": "What are the flash, EEPROM and RAM sizes of the largest device in this family?", "gold_pages": [6], "type": "table", "answer_contains": ["32"]}
+{"id": "a02", "doc": "atmega328p", "question": "How many clock cycles do the multiply instructions need?", "gold_pages": [12], "type": "table"}
+{"id": "a03", "doc": "atmega328p", "question": "How many clock cycles does a direct subroutine call take compared with a relative one?", "gold_pages": [12], "type": "table"}
+{"id": "a04", "doc": "atmega328p", "question": "Which ordering codes exist for the 328P, and which package does each one correspond to?", "gold_pages": [18], "type": "table"}
+{"id": "a05", "doc": "atmega328p", "question": "Which bits of the ADC multiplexer register select the reference voltage?", "gold_pages": [10], "type": "table", "answer_contains": ["REFS1", "REFS0"]}
+{"id": "a06", "doc": "atmega328p", "question": "Which control bits make up the serial peripheral interface control register?", "gold_pages": [10], "type": "table", "answer_contains": ["CPHA", "MSTR"]}
+{"id": "a07", "doc": "atmega328p", "question": "At what address is the first control register of the 16-bit timer, and which compare-output bits does it hold?", "gold_pages": [9], "type": "table", "answer_contains": ["0x80", "COM1A1"]}
+{"id": "a08", "doc": "atmega328p", "question": "What current does the chip typically draw when active and when powered down, at the quoted low-power operating point?", "gold_pages": [1], "type": "text", "answer_contains": ["0.2", "0.1"]}
+{"id": "f01", "doc": "atmega328p", "question": "Show the pin arrangement for the 28-pin dual in-line package and for the 32-lead flat package.", "gold_pages": [2], "type": "figure"}
+{"id": "f02", "doc": "atmega328p", "question": "Where is the block diagram showing the processor core, memories and peripherals connected to the internal bus?", "gold_pages": [5], "type": "figure"}
+{"id": "f03", "doc": "atmega328p", "question": "Show the dimensioned outline of the surface-mount flat package with leads on all four sides and a 7 mm body.", "gold_pages": [19], "type": "figure"}
+{"id": "f04", "doc": "atmega328p", "question": "Show the outline drawing of the smallest leadless package, including the view from underneath.", "gold_pages": [20], "type": "figure"}
+{"id": "f05", "doc": "atmega328p", "question": "Show the drawing of the larger of the two leadless packages, with its exposed pad dimensions.", "gold_pages": [21], "type": "figure"}
+{"id": "f06", "doc": "atmega328p", "question": "What are the body length, width and lead spacing of the 28-lead plastic dual in-line package?", "gold_pages": [22], "type": "figure", "answer_contains": ["2.54"]}
+{"id": "t01", "doc": "atmega328p", "question": "How long will stored data be retained at high temperature versus room temperature?", "gold_pages": [1, 7], "type": "text", "answer_contains": ["20", "100"]}
+{"id": "t02", "doc": "atmega328p", "question": "How many write cycles are the program memory and the data EEPROM rated for?", "gold_pages": [1], "type": "text", "answer_contains": ["10,000"]}
+{"id": "t03", "doc": "atmega328p", "question": "Which sleep modes does the microcontroller support?", "gold_pages": [1, 6], "type": "text", "answer_contains": ["Power-down"]}
+{"id": "t04", "doc": "atmega328p", "question": "Which analog input pins exist only on the surface-mount packages and not on the through-hole one?", "gold_pages": [2, 4], "type": "text", "answer_contains": ["ADC7"]}
+{"id": "t05", "doc": "atmega328p", "question": "What happens to the reset pin when the reset-disable fuse is programmed?", "gold_pages": [3], "type": "text", "answer_contains": ["I/O"]}
+{"id": "t06", "doc": "atmega328p", "question": "If the analog-to-digital block is left unused, what should the pin that powers it be tied to?", "gold_pages": [4], "type": "text", "answer_contains": ["VCC"]}
+{"id": "t07", "doc": "atmega328p", "question": "What supply voltage range and maximum clock frequency does the 328P support?", "gold_pages": [1, 18], "type": "text", "answer_contains": ["5.5", "20"]}
+{"id": "t08", "doc": "atmega328p", "question": "Which errata exist for the 328P, and which silicon revisions do they affect?", "gold_pages": [23], "type": "text", "answer_contains": ["32 kHz"]}
