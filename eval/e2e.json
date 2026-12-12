@@ -1,0 +1,302 @@
+{
+ "n": 15,
+ "key_facts_present": 13,
+ "abstained": 2,
+ "vlm_errors": 0,
+ "retrieval_hits": 14,
+ "results": [
+  {
+   "id": "q01",
+   "doc": "attention",
+   "ok": true,
+   "abstained": false,
+   "vlm_error": false,
+   "ret_hit": true,
+   "retrieved_pages": [
+    8,
+    9,
+    1
+   ],
+   "gold_pages": [
+    8
+   ],
+   "missing": [],
+   "seconds": 45.7,
+   "answer_preview": "**Answer**  \nOn the English-to-German newstest2014 task, the largest model (\"Transformer (big)\") scores 28.4 BLEU points [p.8, Table 2]. This is 2.04 BLEU points higher than the best ensemble reported in the same comparison, ConvS2S Ensembl"
+  },
+  {
+   "id": "a01",
+   "doc": "atmega328p",
+   "ok": true,
+   "abstained": false,
+   "vlm_error": false,
+   "ret_hit": true,
+   "retrieved_pages": [
+    6,
+    1,
+    5
+   ],
+   "gold_pages": [
+    6
+   ],
+   "missing": [],
+   "seconds": 128.3,
+   "answer_preview": "**Answer**  \nFor the largest device in this family (ATmega328P), the memory sizes are 32K Bytes of Flash, 1K Bytes of EEPROM, and 2K Bytes of RAM (SRAM).\n\n**Evidence**  \n* **Table 2-1. Memory Size Summary** lists the device **ATmega328P** w"
+  },
+  {
+   "id": "q03",
+   "doc": "attention",
+   "ok": true,
+   "abstained": false,
+   "vlm_error": false,
+   "ret_hit": true,
+   "retrieved_pages": [
+    9,
+    1,
+    8
+   ],
+   "gold_pages": [
+    9
+   ],
+   "missing": [],
+   "seconds": 46.7,
+   "answer_preview": "**Answer**  \nUsing only one attention head ($h=1$, $d_k=d_v=512$) drops the BLEU score on the development set from $25.8$ (base setting) to $24.9$, a decrease of $0.9$ BLEU points [p.9, Table 3]. It also increases perplexity (PPL) from $4.9"
+  },
+  {
+   "id": "a05",
+   "doc": "atmega328p",
+   "ok": true,
+   "abstained": false,
+   "vlm_error": false,
+   "ret_hit": true,
+   "retrieved_pages": [
+    10,
+    4,
+    2
+   ],
+   "gold_pages": [
+    10
+   ],
+   "missing": [],
+   "seconds": 40.9,
+   "answer_preview": "**Answer**\nThe reference voltage is selected by bits 7 and 6, named **REFS1** and **REFS0**, of the ADC Multiplexer Selection Register (`ADMUX`).\n\n**Evidence**\n* On page 10, the register map shows register `ADMUX` at address `(0x7C)` contai"
+  },
+  {
+   "id": "q04",
+   "doc": "attention",
+   "ok": true,
+   "abstained": false,
+   "vlm_error": false,
+   "ret_hit": true,
+   "retrieved_pages": [
+    9,
+    10,
+    8
+   ],
+   "gold_pages": [
+    10
+   ],
+   "missing": [],
+   "seconds": 53.9,
+   "answer_preview": "**Answer**  \nWhen trained only on the Wall Street Journal (WSJ) corpus, the four-layer Transformer achieves an F1 score of 91.3 on Section 23 of the WSJ test set.\n\n**Evidence**  \n* **Table 4**: The model entry \"Transformer (4 layers)\" under"
+  },
+  {
+   "id": "a06",
+   "doc": "atmega328p",
+   "ok": false,
+   "abstained": true,
+   "vlm_error": false,
+   "ret_hit": false,
+   "retrieved_pages": [
+    9,
+    8,
+    6
+   ],
+   "gold_pages": [
+    10
+   ],
+   "missing": [
+    "CPHA",
+    "MSTR"
+   ],
+   "seconds": 49.1,
+   "answer_preview": "**Answer**\nNot found in the retrieved pages. The retrieved pages show parts of Section 5, \"Register Summary\" for addresses (0xFF) down to (0x80), covering USART0, 2-wire Serial Interface, and Timer/Counter registers, but do not include the "
+  },
+  {
+   "id": "q05",
+   "doc": "attention",
+   "ok": true,
+   "abstained": false,
+   "vlm_error": false,
+   "ret_hit": true,
+   "retrieved_pages": [
+    8,
+    7,
+    9
+   ],
+   "gold_pages": [
+    8
+   ],
+   "missing": [],
+   "seconds": 53.1,
+   "answer_preview": "**Answer**  \nFor English-to-German (EN-DE), the base model required $3.3 \\cdot 10^{18}$ FLOPs, whereas the big model required $2.3 \\cdot 10^{19}$ FLOPs. Thus, the base model used about $14.3\\%$ (or roughly one-seventh) of the training compu"
+  },
+  {
+   "id": "a07",
+   "doc": "atmega328p",
+   "ok": true,
+   "abstained": false,
+   "vlm_error": false,
+   "ret_hit": true,
+   "retrieved_pages": [
+    9,
+    10,
+    1
+   ],
+   "gold_pages": [
+    9
+   ],
+   "missing": [],
+   "seconds": 47.5,
+   "answer_preview": "**Answer**\nThe first control register of the 16-bit timer (Timer/Counter1), **TCCR1A**, is located at address **(0x80)** [p. 9]. It holds the compare-output bits **COM1A1**, **COM1A0**, **COM1B1**, and **COM1B0** [p. 9].\n\n**Evidence**\n- On "
+  },
+  {
+   "id": "q11",
+   "doc": "attention",
+   "ok": true,
+   "abstained": false,
+   "vlm_error": false,
+   "ret_hit": true,
+   "retrieved_pages": [
+    7,
+    9,
+    8
+   ],
+   "gold_pages": [
+    7
+   ],
+   "missing": [],
+   "seconds": 55.6,
+   "answer_preview": "**Answer**  \nThe models were trained using the Adam optimizer with settings $\\beta_1 = 0.9$, $\\beta_2 = 0.98$, and $\\epsilon = 10^{-9}$ [p.7, Section 5.3]. The warm-up length was $warmup\\_steps = 4000$ [p.7, Section 5.3].\n\n**Evidence**  \n- "
+  },
+  {
+   "id": "a08",
+   "doc": "atmega328p",
+   "ok": true,
+   "abstained": false,
+   "vlm_error": false,
+   "ret_hit": true,
+   "retrieved_pages": [
+    1,
+    6,
+    5
+   ],
+   "gold_pages": [
+    1
+   ],
+   "missing": [],
+   "seconds": 58.8,
+   "answer_preview": "**Answer**\nAt the low-power operating point of $1\\text{ MHz}$, $1.8\\text{ V}$, and $25^\\circ\\text{C}$, the chip typically draws $0.2\\text{ mA}$ in Active Mode and $0.1\\text{ }\\mu\\text{A}$ in Power-down Mode.\n\n**Evidence**\n- **Low Power Cons"
+  },
+  {
+   "id": "q12",
+   "doc": "attention",
+   "ok": true,
+   "abstained": false,
+   "vlm_error": false,
+   "ret_hit": true,
+   "retrieved_pages": [
+    7,
+    9,
+    8
+   ],
+   "gold_pages": [
+    7,
+    8
+   ],
+   "missing": [],
+   "seconds": 42.4,
+   "answer_preview": "**Answer**  \nThe big models were trained for 300,000 steps (or 3.5 days), with a step time of 1.0 seconds, on one machine with 8 NVIDIA P100 GPUs.\n\n**Evidence**  \n* \"We trained our models on one machine with 8 NVIDIA P100 GPUs.\" [p.7, Secti"
+  },
+  {
+   "id": "f06",
+   "doc": "atmega328p",
+   "ok": false,
+   "abstained": true,
+   "vlm_error": false,
+   "ret_hit": true,
+   "retrieved_pages": [
+    19,
+    17,
+    22
+   ],
+   "gold_pages": [
+    22
+   ],
+   "missing": [
+    "2.54"
+   ],
+   "seconds": 27.7,
+   "answer_preview": "**Answer**\nNot found in the retrieved pages. The provided pages only list the 28-lead plastic dual in-line package (28P3) as having a nominal width of 0.300\", but they do not provide its detailed mechanical drawing, body length, or lead spa"
+  },
+  {
+   "id": "q13",
+   "doc": "attention",
+   "ok": true,
+   "abstained": false,
+   "vlm_error": false,
+   "ret_hit": true,
+   "retrieved_pages": [
+    8,
+    9,
+    7
+   ],
+   "gold_pages": [
+    8,
+    9
+   ],
+   "missing": [],
+   "seconds": 25.2,
+   "answer_preview": "**Answer**  \nFor the base model, a dropout rate of $P_{drop} = 0.1$ and a label smoothing value of $\\epsilon_{ls} = 0.1$ are applied.\n\n**Evidence**  \n- **Residual Dropout:** \"For the base model, we use a rate of $P_{drop} = 0.1$.\" [p.8, Sec"
+  },
+  {
+   "id": "t01",
+   "doc": "atmega328p",
+   "ok": true,
+   "abstained": false,
+   "vlm_error": false,
+   "ret_hit": true,
+   "retrieved_pages": [
+    7,
+    1,
+    15
+   ],
+   "gold_pages": [
+    1,
+    7
+   ],
+   "missing": [],
+   "seconds": 35.1,
+   "answer_preview": "**Answer**  \nData retention is specified as 20 years at high temperature ($85^\\circ\\text{C}$) versus 100 years at room temperature ($25^\\circ\\text{C}$), with a projected failure rate of much less than 1 PPM.\n\n**Evidence**  \n* \"Data retentio"
+  },
+  {
+   "id": "q14",
+   "doc": "attention",
+   "ok": true,
+   "abstained": false,
+   "vlm_error": false,
+   "ret_hit": true,
+   "retrieved_pages": [
+    3,
+    5,
+    8
+   ],
+   "gold_pages": [
+    3
+   ],
+   "missing": [],
+   "seconds": 44.9,
+   "answer_preview": "**Answer**  \nThe encoder is composed of a stack of $N = 6$ identical layers [p.3, Section 3.1]. To facilitate residual connections, all sub-layers in the model produce outputs of dimension $d_{\\text{model}} = 512$ [p.3, Section 3.1].\n\n**Evi"
+  }
+ ]
+}
